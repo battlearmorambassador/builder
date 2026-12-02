@@ -8,7 +8,7 @@ function route() {
     if (!p?.startsWith("/Lotus/")) { location.hash = "#/eye"; return; }
     show("view-skin");
     window.scrollTo(0, 0);
-    showSkin(p, q.get("as") === "suit");
+    showSkin(p, q.get("as") === "suit", q.get("t"));
   } else if (hash === "#/eye") {
     show("view-eye");
     $("#eye-path").focus();

@@ -90,7 +90,7 @@ function buildWeaponSkin() {
   return out.join("\n") + "\n";
 }
 let sk = null;
-async function showSkin(path, asSuit = false) {
+async function showSkin(path, asSuit = false, target = null) {
   sk = { path, desc: "", useLook: true, info: null, name: "", target: ALL_SUITS, parts: "both", lockHelmet: true, picked: new Set(), decoOff: new Set(), abilityDesc: new Map(), descOpen: new Set(), slots: new Map() };
   $("#skin-title").textContent = tail(path);
   $("#skin-path").textContent = path;
@@ -117,7 +117,7 @@ async function showSkin(path, asSuit = false) {
   if (weapon) {
     sk.info = info;
     sk.name = fmt(T.nameSkin, info.name);
-    sk.target = info.root || path;
+    sk.target = target?.startsWith("/Lotus/") ? target : info.root || path;
     $("#skin-title").textContent = info.name;
     if (info.icon) setIcon($("#skin-icon"), info.icon);
     const all = await loadList("weapon").catch(() => []);
@@ -132,6 +132,7 @@ async function showSkin(path, asSuit = false) {
   sk.info = info;
   sk.name = fmt(T.nameSkin, info.name);
   sk.parts = info.head.length ? "both" : "body";
+  if (target?.startsWith("/Lotus/")) sk.target = target;
   info.parts.forEach((c, i) => { if (!isFx(c.Type)) sk.picked.add(i); });
   $("#skin-title").textContent = info.name;
   if (info.icon) setIcon($("#skin-icon"), info.icon);
