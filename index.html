@@ -8,6 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="base.css">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -30,7 +31,7 @@
   <header class="bar">
     <a href="#/" class="brand" data-text="appName">Metadata Patch Builder</a>
     <span></span>
-    <nav class="bar-right"><a class="navlink" href="#/pick" data-text="newPatch">New patch</a><a class="navlink" href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a class="navlink" href="#/check" data-text="checkPatch">Verify your patch</a><a class="navlink" href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
+    <nav class="bar-right tabs"><a href="#/pick" data-text="newPatch">New patch</a><a href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a href="#/check" data-text="checkPatch">Verify your patch</a><a href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
   </header>
   <div class="choose-inner">
     <h2 class="choose-title" data-text="newPatchQuestion">What do you want to patch?</h2>
@@ -49,7 +50,7 @@
   <header class="bar">
     <a href="#/" class="brand" data-text="appName">Metadata Patch Builder</a>
     <span></span>
-    <nav class="bar-right"><a class="navlink" href="#/pick" data-text="newPatch">New patch</a><a class="navlink" href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a class="navlink" href="#/check" data-text="checkPatch">Verify your patch</a><a class="navlink" href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
+    <nav class="bar-right tabs"><a href="#/pick" data-text="newPatch">New patch</a><a href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a href="#/check" data-text="checkPatch">Verify your patch</a><a href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
   </header>
   <form class="eye-inner" id="eye-form">
     <div class="path-w"><input class="input" id="eye-path" data-text-placeholder="searchOrPaste" placeholder="Search by name or paste a path, e.g. /Lotus/Powersuits/Stalker/Stalker" spellcheck="false" autocomplete="off"></div>
@@ -77,7 +78,7 @@
   <header class="bar">
     <a href="#/" class="brand" data-text="appName">Metadata Patch Builder</a>
     <span></span>
-    <nav class="bar-right"><a class="navlink" href="#/pick" data-text="newPatch">New patch</a><a class="navlink" href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a class="navlink" href="#/check" data-text="checkPatch">Verify your patch</a><a class="navlink" href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
+    <nav class="bar-right tabs"><a href="#/pick" data-text="newPatch">New patch</a><a href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a href="#/check" data-text="checkPatch">Verify your patch</a><a href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
   </header>
   <div class="edit-head">
     <div class="target">
@@ -111,7 +112,7 @@
   <header class="bar">
     <a href="#/" class="brand" data-text="appName">Metadata Patch Builder</a>
     <span></span>
-    <nav class="bar-right"><a class="navlink" href="#/pick" data-text="newPatch">New patch</a><a class="navlink" href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a class="navlink" href="#/check" data-text="checkPatch">Verify your patch</a><a class="navlink" href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
+    <nav class="bar-right tabs"><a href="#/pick" data-text="newPatch">New patch</a><a href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a href="#/check" data-text="checkPatch">Verify your patch</a><a href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
   </header>
   <div class="collection">
     <h2 class="choose-title" data-text="patchCollection">Patch Collection</h2>
@@ -125,7 +126,7 @@
   <header class="bar">
     <a href="#/" class="brand" data-text="appName">Metadata Patch Builder</a>
     <span></span>
-    <nav class="bar-right"><a class="navlink" href="#/pick" data-text="newPatch">New patch</a><a class="navlink" href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a class="navlink" href="#/check" data-text="checkPatch">Verify your patch</a><a class="navlink" href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
+    <nav class="bar-right tabs"><a href="#/pick" data-text="newPatch">New patch</a><a href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a href="#/check" data-text="checkPatch">Verify your patch</a><a href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
   </header>
   <div class="check-head">
     <h2 class="choose-title" data-text="checkPatch">Verify your patch</h2>
@@ -155,16 +156,16 @@
 <section id="view-pick" class="view" hidden>
   <header class="bar">
     <a href="#/" class="brand" data-text="appName">Metadata Patch Builder</a>
-    <nav class="cats bar-center" id="cats">
+    <nav class="bar-center tabs" id="cats">
       <button data-cat="suit" data-text="suit">Suit</button>
       <button data-cat="weapon" data-text="weapon">Weapon</button>
       <button data-cat="upgrade" data-text="modsArcanes">Mods / Arcanes</button>
     </nav>
-    <nav class="bar-right"><a class="navlink" href="#/pick" data-text="newPatch">New patch</a><a class="navlink" href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a class="navlink" href="#/check" data-text="checkPatch">Verify your patch</a><a class="navlink" href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
+    <nav class="bar-right tabs"><a href="#/pick" data-text="newPatch">New patch</a><a href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a href="#/check" data-text="checkPatch">Verify your patch</a><a href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
   </header>
   <div class="pick-tools">
     <input id="search" class="input search" type="search" data-text-placeholder="searchItems" placeholder="Search by name or path" autocomplete="off" spellcheck="false">
-    <div class="pick-row"><div class="subcats" id="subcats"></div><div class="pick-legend" id="pick-legend" hidden></div><button class="btn btn-ghost" id="btn-multi" type="button" data-text="selectMultiple">Select multiple</button></div>
+    <div class="pick-row"><div class="subcats tabs" id="subcats"></div><div class="pick-legend" id="pick-legend" hidden></div><button class="navlink" id="btn-multi" type="button" data-text="selectMultiple">Select multiple</button></div>
   </div>
   <div id="pick-status" class="status"></div>
   <div id="grid" class="grid"></div>
@@ -179,7 +180,7 @@
   <header class="bar">
     <a href="#/" class="brand" data-text="appName">Metadata Patch Builder</a>
     <span></span>
-    <nav class="bar-right"><a class="navlink" href="#/pick" data-text="newPatch">New patch</a><a class="navlink" href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a class="navlink" href="#/check" data-text="checkPatch">Verify your patch</a><a class="navlink" href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
+    <nav class="bar-right tabs"><a href="#/pick" data-text="newPatch">New patch</a><a href="#/eye" data-text="sentientBuilder">Sentient Builder</a><a href="#/check" data-text="checkPatch">Verify your patch</a><a href="#/collection" data-text="patchCollection">Patch Collection</a></nav>
   </header>
   <div class="edit-head">
     <label class="label" for="patch-name" data-text="patchName">Patch name</label>
@@ -240,7 +241,7 @@
     </div>
     <div class="pane">
       <div class="pane-head">
-        <div class="out-tabs" id="out-tabs" hidden><button type="button" data-tab="preview" data-text="preview">Preview</button><button type="button" data-tab="output" data-text="output">Output</button></div>
+        <div class="out-tabs tabs" id="out-tabs" hidden><button type="button" data-tab="preview" data-text="preview">Preview</button><button type="button" data-tab="output" data-text="output">Output</button></div>
         <span id="out-title" data-text="output">Output</span>
         <button class="btn btn-ghost" id="btn-copy" data-text="copy">Copy</button>
       </div>

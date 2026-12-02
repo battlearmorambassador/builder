@@ -1,72 +1,45 @@
 :root {
-  --bg: #000;
-  --panel: #070707;
-  --hover: #0f0f0f;
   --hover-2: #161616;
-  --line: #1f1f1f;
-  --line-2: #2e2e2e;
-  --fg: #ededed;
-  --dim: #8a8a8a;
-  --faint: #7a7a7a;
-  --err: #ff5f56;
-  --warn: #ff9f43;
-  --mono: "JetBrains Mono", ui-monospace, Consolas, monospace;
-  --sans: "Inter", system-ui, sans-serif;
   --wide: 1200px;
-  color-scheme: dark;
 }
-* { box-sizing: border-box; }
-html, body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.5 var(--sans); }
-a { color: var(--fg); text-decoration: none; border-bottom: 1px solid var(--line-2); }
-a:hover, .input:focus, .btn:hover, .choice:hover, .card.picked, .pane.drop { border-color: var(--fg); }
-[hidden] { display: none !important; }
+.choice:hover, .card.picked, .pane.drop { border-color: var(--fg); }
 p { margin: 0; }
-code, pre { font-family: var(--mono); }
-img { max-width: 100%; }
 
-.small, code, pre, .label, .pane-head, .rcount, .action-log, .eye-chip, .ab-num, .res .ln, .rpath, .rmore, .inh summary, .add-item, .status, .loc, .node .sum, .stat .eq, .game, .add-list .grp, .more-fields, .eye-target, .path-sugg .pp, .action-stat small, .res .sev, .tree-bar .btn, .add-list button span:last-child, .ab-tools button, .ab-tw { font-size: 13px; }
-.muted, .label, .check, .pick-legend, .subtitle, .node .k, .target code, .rcount, .rfull, .col-desc, .col-tw, .ab-num, .ab-tw, .action-log, .pane-head, .eye-more summary, .action-info summary, #multi-count, .res.info .sev, .output .o { color: var(--dim); }
+code, pre, .label, .pane-head, .rcount, .action-log, .eye-chip, .ab-num, .res .ln, .rpath, .rmore, .inh summary, .add-item, .status, .loc, .node .sum, .stat .eq, .game, .add-list .grp, .more-fields, .eye-target, .path-sugg .pp, .action-stat small, .res .sev, .tree-bar .btn, .add-list button span:last-child, .ab-tools button, .ab-tw { font-size: 13px; }
+.label, .check, .pick-legend, .subtitle, .node .k, .target code, .rcount, .rfull, .col-desc, .col-tw, .ab-num, .ab-tw, .action-log, .pane-head, .eye-more summary, .action-info summary, #multi-count, .res.info .sev, .output .o { color: var(--dim); }
 .empty, .ok, .status, .loc, .node .sum, .gutter, .res .ln, .eye-target, .path-sugg .pp, .add-list .grp, .add-list button span:last-child, .more-fields, .inh summary, .removed .k, .output .c, .stat .eq, .subtitle .sep { color: var(--faint); }
 .output .h, .node.mod > .line > .k .nm, .eye-mode:has(input:checked) strong { color: #fff; }
-.choice .nm, .target strong, .brand, .sec-title, .eye-mode strong, .col-folder .col-name, .rpath, .output .h { font-weight: 500; }
+.choice .nm, .target strong, .sec-title, .eye-mode strong, .col-folder .col-name, .rpath, .output .h { font-weight: 500; }
 
-.check, .legend-item, .pick-legend, .opts, .cond, #cond-opts, .fr-row, .tree-bar, .stat .eq, .inh summary, .action-stat, .action-log > div, .action-info-list > div, .eye-actions, .ab-row, .part-row, .eye-chip, .multi-bar, .edit-foot, .pane-head, .sec-head, .rhead, .target, .eye-mode, .action-undo, .col-row, .bar-center, .bar-right, .subcats, .out-tabs, .action-buttons, .ab-add, .ab-tools, .collection-bar, .blank-form, .eye-batch, .fr-list, .actions, .add-list button, .sugg.path-sugg button, .path-sugg .pn, .mod-flag, .tip, .chip, .action-row { display: flex; align-items: center; gap: 8px; }
+.check, .legend-item, .pick-legend, .opts, .cond, #cond-opts, .fr-row, .tree-bar, .stat .eq, .inh summary, .action-stat, .action-log > div, .action-info-list > div, .eye-actions, .ab-row, .part-row, .eye-chip, .multi-bar, .edit-foot, .pane-head, .sec-head, .rhead, .target, .eye-mode, .action-undo, .col-row, .action-buttons, .ab-add, .ab-tools, .collection-bar, .blank-form, .eye-batch, .fr-list, .actions, .add-list button, .sugg.path-sugg button, .path-sugg .pn, .mod-flag, .tip, .chip, .action-row { display: flex; align-items: center; gap: 8px; }
 .pane-head, .sec-head, .rhead, .edit-foot, .action-log > div, .action-info-list > div, .part-row, .add-list button { justify-content: space-between; }
-.opts, .cond, #cond-opts, .fr-row, .tree-bar, .bar-right, .subcats, .fr-list, .blank-form, .eye-batch, .actions, .action-row { flex-wrap: wrap; }
+.opts, .cond, #cond-opts, .fr-row, .tree-bar, .fr-list, .blank-form, .eye-batch, .actions, .action-row { flex-wrap: wrap; }
 .stat, .fr, .eye-inner, .eye-choices, .eye-modes, .eye-panel, .skin-form, .skin-list, .deco-list, .action-summary, .action-form, .action-list, .eye-field, .ab-desc, .eye-mode > span, .blank, .pick-tools, .rfull, .choice, .card, .ab-list { display: flex; flex-direction: column; gap: 10px; }
 .choice, .card, .blank { align-items: center; }
 
 .choice, .card, .target, .pane, .eye-mode, .eye-panel, .ab-list, .add-menu, .sugg, .tip-box { border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
 .add-menu, .sugg { border-color: var(--line-2); }
-.bar, .pick-tools, .edit-foot, .multi-bar { position: sticky; z-index: 5; background: rgba(0,0,0,.9); backdrop-filter: blur(8px); }
-.bar, .pick-tools { top: 0; }
+.pick-tools, .edit-foot, .multi-bar { position: sticky; z-index: 5; background: rgba(0,0,0,.9); backdrop-filter: blur(8px); }
 .edit-foot, .multi-bar { bottom: 0; padding: 12px 24px; border-top: 1px solid var(--line); }
 .choose-inner, .collection, .edit-head, .check-head, .edit-body, .grid, .status, .pick-tools { width: 100%; max-width: var(--wide); margin: 0 auto; padding: 16px 24px; }
 .ab-row, .col-row, .res, .ab-desc, .action-summary, .action-form, .action-list, .fr, .tree-bar, .basic-note, .pane-head { padding: 8px 12px; border-bottom: 1px solid var(--line); }
 .ab-row:last-child, .res:last-child, .ab-desc:last-child, .col-row:last-child { border-bottom: 0; }
 .col-row:hover, .res:hover, .ab-click:hover, .node .line:hover, .add-list button:hover, .add-list button.sel, .sugg button:hover, .sugg button.sel { background: var(--hover); }
 
-.input { width: 100%; background: var(--bg); color: var(--fg); border: 1px solid var(--line-2); border-radius: 6px; padding: 8px 10px; font: inherit; outline: none; }
 .input.bad { border-color: var(--err); }
 .input.mini, .part-slot { padding: 4px 8px; }
 select.input { appearance: none; padding-right: 26px; background-image: linear-gradient(45deg, transparent 50%, var(--dim) 50%), linear-gradient(135deg, var(--dim) 50%, transparent 50%); background-position: calc(100% - 14px) 50%, calc(100% - 9px) 50%; background-size: 5px 5px; background-repeat: no-repeat; }
-.btn, .navlink, .cats button, .subcats button, .out-tabs button { border: 1px solid var(--line-2); border-radius: 6px; padding: 6px 12px; background: none; color: var(--fg); font: 500 14px var(--sans); white-space: nowrap; cursor: pointer; }
-.navlink, .cats button, .subcats button, .out-tabs button, .btn-ghost { border-color: transparent; color: var(--dim); }
-.navlink:hover, .cats button.on, .subcats button.on, .out-tabs button.on, #btn-multi.on, .btn-ghost:hover { color: var(--fg); border-color: var(--line-2); }
-.btn-primary { background: var(--fg); color: var(--bg); border-color: var(--fg); }
+.btn-ghost { border-color: transparent; color: var(--dim); }
+.btn-ghost:hover { color: var(--fg); border-color: var(--line-2); }
 .btn:disabled, .check:has(input:disabled), .eye-mode:has(input:disabled), .ab-tools button:disabled { opacity: .4; cursor: default; }
-.start { padding: 10px 28px; border-radius: 999px; }
 .btn-x, .more-fields, .add-list button, .tw, .sugg button, .rmore, .col-get, .ab-tools button, .eye-chip button, #check-input { background: none; border: 0; color: var(--dim); font: inherit; cursor: pointer; }
-.btn-x:hover, .more-fields:hover, .tw:hover, .rmore:hover, .subtitle a:hover, .cats button:hover, .subcats button:hover, .inh summary:hover, .eye-chip button:hover, .col-get:hover, .ab-tools button:hover { color: var(--fg); }
+.btn-x:hover, .more-fields:hover, .tw:hover, .rmore:hover, .subtitle a:hover, .inh summary:hover, .eye-chip button:hover, .col-get:hover, .ab-tools button:hover { color: var(--fg); }
 .add-list button, .sugg button { width: 100%; padding: 6px 8px; border-radius: 6px; color: var(--fg); text-align: left; }
 .check, .eye-mode, .ab-click, .rhead, .res, .col-row, summary, .node .k.click, .node .sum { cursor: pointer; }
 .check input, .eye-mode input, .col-pick { accent-color: #fff; }
 .label { display: block; margin-bottom: 6px; }
 .toast { position: fixed; left: 50%; bottom: 80px; transform: translateX(-50%); z-index: 20; padding: 8px 16px; border-radius: 999px; background: var(--fg); color: var(--bg); }
-.spinner { display: inline-block; width: 10px; height: 10px; margin-right: 6px; border: 1.5px solid var(--faint); border-top-color: var(--fg); border-radius: 50%; animation: spin .8s linear infinite; }
-@keyframes spin { to { transform: rotate(360deg); } }
 .empty, .ok { padding: 28px 16px; text-align: center; }
-.warn { color: var(--warn); }
 .warn a { color: inherit; border-color: currentColor; }
 
 .home { min-height: 100vh; display: grid; place-items: center; padding: 24px 16px; text-align: center; }
@@ -77,11 +50,7 @@ select.input { appearance: none; padding-right: 26px; background-image: linear-g
 .subtitle { margin-bottom: 32px; line-height: 2; }
 .subtitle a { color: var(--dim); }
 .subtitle .sep { margin: 0 6px; }
-.actions, .bar-center { justify-content: center; }
-.bar { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 24px; padding: 12px 24px; border-bottom: 1px solid var(--line); }
-.brand { border: 0; white-space: nowrap; }
-.bar-center { overflow-x: auto; }
-.bar-right { justify-content: flex-end; }
+.actions { justify-content: center; }
 .choose-inner { padding-top: 12vh; text-align: center; }
 .choices { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
 .choice { padding: 28px 16px 22px; }
@@ -93,8 +62,7 @@ select.input { appearance: none; padding-right: 26px; background-image: linear-g
 .blank-form .input { font-family: var(--mono); }
 .blank-form .small { flex-basis: 100%; text-align: left; }
 
-.pick-tools { top: 58px; z-index: 4; }
-.search { font-size: 16px; padding: 10px 14px; }
+.pick-tools { top: 59px; z-index: 4; }
 .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
 .card { position: relative; padding: 16px 10px 12px; color: var(--fg); font: inherit; cursor: pointer; }
 .card img { width: 84px; height: 84px; object-fit: contain; }
@@ -248,7 +216,7 @@ select.input { appearance: none; padding-right: 26px; background-image: linear-g
 .ab-tw { width: 10px; flex: none; }
 .ab-desc { gap: 6px; padding-left: 38px; }
 
-.out-tabs button { border-radius: 999px; padding: 4px 12px; text-transform: uppercase; letter-spacing: .04em; font-size: 13px; }
+.out-tabs button { padding: 4px 12px; text-transform: uppercase; letter-spacing: .04em; }
 #card-preview { padding: 20px; display: flex; justify-content: center; }
 .mod-card { position: relative; width: 256px; height: calc(340px + var(--mod-extra, 0px)); margin: 34px 0 60px; }
 .mod-plain { background: #0b0b0b; border: 1px solid var(--mod-rail); }
@@ -300,8 +268,6 @@ select.input { appearance: none; padding-right: 26px; background-image: linear-g
   .pick-row > #btn-multi { grid-column: 2; }
   .pick-row > .pick-legend { grid-column: 1 / -1; grid-row: 2; justify-self: start; }
   .pick-tools { position: static; }
-  .bar { grid-template-columns: 1fr; justify-items: start; padding: 12px 16px; gap: 12px; }
-  .bar-right { justify-content: flex-start; }
   .choose-inner, .collection, .edit-head, .check-head, .edit-body, .grid, .status, .pick-tools, .edit-foot { padding-left: 16px; padding-right: 16px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); }
   .edit-foot .muted { display: none; }
